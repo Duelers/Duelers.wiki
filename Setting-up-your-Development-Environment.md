@@ -30,12 +30,7 @@ This is a list of software that you'll need in order to work on _certain areas_ 
 * 7Zip (for creating/unpacking Cardboard releases)
 
 ## Get Access
-As a developer you will need access to the github repository, the discord server and trello.
-Trello
-Trello is used for managing bug reports and ‘user stories’. Please ask for an invite.
-
-Tickets and Bugs: https://trello.com/b/R65PoRQe/2duelyst-its-a-pun-to-do-list  
-Project Roadmap & meeting minutes: https://trello.com/b/ZtTtOP17/duelyst-2-project-plan
+As a developer you will need access to the github repository and discord server.
 
 ### GitHub
 
@@ -44,7 +39,11 @@ The project's source code can be found here: https://github.com/Duelers
 Please ask for an invite to join the organisation.
 
 Tickets and bugs: https://github.com/Duelers/Duelers/issues
+
 Project roadmap: https://github.com/Duelers/Duelers/projects
+
+### Discord
+The current discord link can be found on the [Helpful Links](https://github.com/Duelers/Duelers/wiki/Helpful-Links) page.
 
 ## Installation
 
