@@ -1,4 +1,9 @@
 ## Table of Contents
+* [Recommended Setup](https://github.com/Duelers/Duelers/wiki/Setting-up-your-Development-Environment#recommended-setup)
+* [Get Access](https://github.com/Duelers/Duelers/wiki/Setting-up-your-Development-Environment#get-access)
+* [Installation](https://github.com/Duelers/Duelers/wiki/Setting-up-your-Development-Environment#installation)
+* [Your First Commit](https://github.com/Duelers/Duelers/wiki/Setting-up-your-Development-Environment#your-first-commit)
+* [Agile Development](https://github.com/Duelers/Duelers/wiki/Setting-up-your-Development-Environment#agile-development)
 
 ## Recommended Setup
 Here are some recommendations for setting up your developer environment. 
