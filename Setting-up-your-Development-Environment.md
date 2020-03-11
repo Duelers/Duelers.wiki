@@ -84,3 +84,27 @@ Regarding (1): This can be best done by monitoring Issues and/or talking to othe
 Regarding (2): Commits that tackle multiple issues at once are harder to code review, leading to delays. Moreover, if you change six things, five of which are good but one is bad then we can’t merge the good stuff until the bad is sorted. A much better approach (wherever possible) is to create separate branches for each individual issue. This approach will greatly improve team velocity.
 
 Regarding (3): As of typing there are no official style guidelines for this project. Therefore you should default to using the best practices for the language in question and match whatever the style is of the file you're editing.
+
+## Agile Development
+This project is managed using agile methodologies with a flat hierarchy. 
+
+### Manifesto for Agile Software Development
+
+> We are uncovering better ways of developing
+> software by doing it and helping others do it.
+> Through this work we have come to value:
+
+> Individuals and interactions over processes and tools
+> Working software over comprehensive documentation
+> Customer collaboration over contract negotiation
+> Responding to change over following a plan
+
+> That is, while there is value in the items on
+> the right, we value the items on the left more.
+
+### Philosophy
+> “It is easier to ask for forgiveness than it is to ask for permission” - Grace Hopper.
+
+For this project, we're keen to encourage a “Git shit done” mentality whereby everyone has a bias towards action. While discussions are useful, we’d much rather see working software. 
+
+As part of agile, we should aim to move quickly, with fast and meaningful updates and releases (continuous integration/deployment). To achieve this, we should invest time in our tooling, infrastructure and code quality. We should also revise procedures frequently, aim to eliminate bottlenecks, and focus on improving robustness (i.e. ensure that the project can survive even if key people leave). 
