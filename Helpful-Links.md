@@ -8,7 +8,7 @@
 * [PyCharm](https://www.jetbrains.com/pycharm/download/#section=windows). Useful for adding cards, which is done using a python script.
 
 ## Tutorials
-* [Windows Dev Setup](https://dev.to/mumu/windows-subsystem-for-linux-java-setup-2b2b)
+* [Windows Dev Setup](https://dev.to/mumu/windows-subsystem-for-linux-java-setup-2b2b). Covers setting up Windows as a Java dev environment with WSL.
 * [Git Usage](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
 * [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/). An extremely useful set of videos that MIT released that covers a bunch of random bits that you probably didn't learn in school, but are important to actually working on real projects.
 * [MVC Intro](https://www.youtube.com/watch?v=0UVfvJJRtSU). An intro to the MVC pattern that the project roughly uses.
