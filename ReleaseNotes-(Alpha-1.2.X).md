@@ -15,6 +15,7 @@
 ### Developer Stuff:
 
 * Moved documentation to Github Wiki
+* Build exe script to automate release 
 
 ### Notes/Misc:
 
