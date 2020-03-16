@@ -1,4 +1,4 @@
-### Release Date: XX/XX/XXXX
+### Release Date: 16/03/2020
 
 ### Features:
 
@@ -9,7 +9,6 @@
 
 * Fixed Game Breaking multiplayer bug
 * Current/max Mana now has numbers displayed
-* Improved how 'OnCounterAttack' abilities work
 
 ### Mod support:
 
