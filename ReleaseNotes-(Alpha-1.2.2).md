@@ -13,6 +13,11 @@
 * Counterattack ability of Phantom, Seer, and Revenant should now work correctly.
 * Global chat now auto scrolls when msg box is full. 
 
+### Balance Changes:
+
+* Spiral Technique is now 7 mana
+* Aymara Healer is now a 6 mana 5/5 without Provoke.
+
 ### Mod support:
 
 * None
