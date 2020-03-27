@@ -18,6 +18,7 @@
 * Global chat now auto scrolls when msg box is full. 
 * When Importing decks, the pop-up menu now defaults to the 'exported_decks' folder.
 * When casting spells the UI now highlights legal squares.
+* Basic support for different screen resolutions. 
 
 ### Balance Changes:
 
