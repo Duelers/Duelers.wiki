@@ -16,6 +16,7 @@
 * Counterattack ability of Phantom, Seer, and Revenant should now work correctly.
 * Global chat now auto scrolls when msg box is full. 
 * When Importing decks, the pop-up menu now defaults to the 'exported_decks' folder.
+* When casting spells the UI now highlights legal squares.
 
 ### Balance Changes:
 
