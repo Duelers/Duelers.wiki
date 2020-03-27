@@ -2,12 +2,13 @@
 
 ### Features:
 
-* More Cards.
+* More Cards, Abyssian and Vetruvian generals added.
 * Added new keyword: "backstab"
 * Deck Size added to replace button.
 * Opponent hand/deck size added to UI.
 * Spells should now use unique fx.
 * Basic faction support has been added to deckbuilding
+* Added Mercenary faction, with two unique generals (Good Boi and Calibero).
 
 ### Bug Fixes & Other Improvements:
 
