@@ -2,10 +2,12 @@
 
 ### Features:
 
-* More Cards
+* More Cards.
 * Added new keyword: "backstab"
 * Deck Size added to replace button.
-* Opponent hand/deck size added to UI
+* Opponent hand/deck size added to UI.
+* Spells should now use unique fx.
+* Basic faction support has been added.
 
 ### Bug Fixes & Other Improvements:
 
@@ -13,7 +15,7 @@
 * Fixed Replace bug where you couldn't play the card you recently replaced into.
 * Counterattack ability of Phantom, Seer, and Revenant should now work correctly.
 * Global chat now auto scrolls when msg box is full. 
-* When Importing decks, the pop menu now defaults to the 'exported_decks' folder.
+* When Importing decks, the pop-up menu now defaults to the 'exported_decks' folder.
 
 ### Balance Changes:
 
@@ -29,6 +31,7 @@
 * Server Name is now displayed on Login Screen
 * Remove 'Next Card'
 * Old accounts now try to update the collection if server has different cards.
+* Maven now enforces style guidelines on commit
 
 ### Notes/Misc:
 
