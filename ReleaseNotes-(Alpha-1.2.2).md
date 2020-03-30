@@ -3,7 +3,7 @@
 ### Features:
 
 * More Cards, Abyssian and Vetruvian generals added.
-* Added new keyword: "backstab"
+* Added new keywords: "backstab", "Valor"
 * Deck Size added to replace button.
 * Opponent hand/deck size added to UI.
 * Spells now use unique fx.
@@ -18,6 +18,7 @@
 * Global chat now auto scrolls when msg box is full. 
 * When Importing decks, the pop-up menu now defaults to the 'exported_decks' folder.
 * When casting spells the UI now highlights legal squares.
+* Added new mechanics (e.g "whenever a spell is cast")
 
 ### Balance Changes:
 
@@ -26,7 +27,7 @@
 
 ### Mod support:
 
-* None
+* Custom cards can now be imported from AppData (if in 'local host' mode)
 
 ### Developer Stuff:
 
@@ -34,6 +35,8 @@
 * Remove 'Next Card'
 * Old accounts now try to update the collection if server has different cards.
 * Maven now enforces style guidelines on commit
+* Simplified release and card importing scripts
+* Deleted Duelyst account
 
 ### Notes/Misc:
 
