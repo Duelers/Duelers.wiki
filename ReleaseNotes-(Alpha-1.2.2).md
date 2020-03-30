@@ -6,7 +6,7 @@
 * Added new keywords: "backstab", "Valor"
 * Deck Size added to replace button.
 * Opponent hand/deck size added to UI.
-* Spells now use unique fx.
+* Spells now use unique fx, minion abilities now use fx
 * Basic faction support has been added to deckbuilding
 * Added Mercenary faction, with two unique generals (Good Boi and Calibero).
 
@@ -18,7 +18,6 @@
 * Global chat now auto scrolls when msg box is full. 
 * When Importing decks, the pop-up menu now defaults to the 'exported_decks' folder.
 * When casting spells the UI now highlights legal squares.
-* Added new card mechanics (e.g "whenever a spell is cast")
 
 ### Balance Changes:
 
