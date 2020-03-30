@@ -18,7 +18,7 @@
 * Global chat now auto scrolls when msg box is full. 
 * When Importing decks, the pop-up menu now defaults to the 'exported_decks' folder.
 * When casting spells the UI now highlights legal squares.
-* Added new mechanics (e.g "whenever a spell is cast")
+* Added new card mechanics (e.g "whenever a spell is cast")
 
 ### Balance Changes:
 
