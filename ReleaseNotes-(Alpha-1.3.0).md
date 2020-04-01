@@ -8,7 +8,8 @@
 
 ### Bug Fixes & Other Improvements:
 
-* None
+* Adding/Removing cards is not left click/right click.
+* Added Starter Decks in the "exported decks" folder. To use, just import them in the collection menu
 
 ### Mod support:
 
