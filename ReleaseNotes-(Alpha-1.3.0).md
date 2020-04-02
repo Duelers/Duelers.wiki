@@ -13,7 +13,7 @@
 
 ### Mod support:
 
-* None
+* fixed a bug where the spell icons for customCards was set to the wrong folder (game now looking the appData/sprites folder) 
 
 ### Developer Stuff:
 
