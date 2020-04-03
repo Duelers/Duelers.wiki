@@ -4,7 +4,7 @@
 
 ## IDEs
 * [IntelliJ](https://www.jetbrains.com/idea/download/#section=windows). Used by many team members, pretty tried and true. Magics a lot of Java stuff for you, and if that sounds good to you, use it. [This setup video](https://www.youtube.com/watch?v=S_GLO5la_nI) may be helpful.
-* [VSCode](https://code.visualstudio.com/Download). Lighter weight than IntelliJ but has less magic. It's a great option if you're more comfortable with command line tools and having to do a bit of configuration. [The official Java setup guide](https://code.visualstudio.com/docs/languages/java) may be useful.
+* [VSCode](https://code.visualstudio.com/Download). Lighter weight than IntelliJ but has less magic. It's a great option if you're more comfortable with command line tools and having to do a bit of configuration. [The official Java setup guide](https://code.visualstudio.com/docs/languages/java) may be useful. A team member wrote [a guide](https://dev.to/mumu/windows-subsystem-for-linux-java-setup-2b2b) to setting up Linux on Windows easily with VSCode.
 * [PyCharm](https://www.jetbrains.com/pycharm/download/#section=windows). Useful for adding cards, which is done using a python script.
 
 ## Tutorials
